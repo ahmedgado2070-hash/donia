@@ -1,0 +1,93 @@
+/* إعدادات عامة */
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f4f7fe;
+    color: #1e293b;
+}
+
+/* تدرج الهيدر */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
+
+/* بطاقات الإحصائيات */
+.stat-card {
+    border-radius: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.stat-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* الحقول والأزرار */
+.form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.15);
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* بطاقة الطالب في القائمة */
+.student-item {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-right: 5px solid #3b82f6;
+    border-radius: 12px;
+    padding: 14px 18px;
+    transition: all 0.2s ease;
+    animation: fadeInSlide 0.3s ease forwards;
+}
+
+.student-item:hover {
+    background-color: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+.student-item.status-pass {
+    border-right-color: #10b981;
+}
+
+.student-item.status-mercy {
+    border-right-color: #f59e0b;
+}
+
+.student-item.status-fail {
+    border-right-color: #ef4444;
+}
+
+/* بطاقة تقرير الرأفة */
+.mercy-summary-card {
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border: 1px solid #fcd34d;
+    border-radius: 14px;
+    padding: 20px;
+    animation: fadeInSlide 0.35s ease forwards;
+}
+
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
